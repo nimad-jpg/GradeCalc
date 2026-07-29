@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Science Trivia - GradeCalc</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5f4ee;
+}
+
+.container{
+width:90%;
+max-width:800px;
+margin:60px auto;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.title h1{
+color:#1d7a45;
+font-size:45px;
+}
+
+.quiz{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+margin-bottom:20px;
+}
+
+.question{
+margin-bottom:25px;
+}
+
+.question h3{
+margin-bottom:15px;
+}
+
+label{
+display:block;
+background:#f1f1f1;
+padding:12px;
+border-radius:10px;
+margin:8px 0;
+cursor:pointer;
+transition:.3s;
+}
+
+label:hover{
+background:#dff3e7;
+}
+
+button{
+
+width:100%;
+padding:16px;
+background:#1d7a45;
+color:white;
+border:none;
+border-radius:12px;
+font-size:18px;
+cursor:pointer;
+
+}
+
+button:hover{
+transform:translateY(-3px);
+}
+
+.result{
+
+margin-top:25px;
+text-align:center;
+font-size:25px;
+font-weight:bold;
+color:#1d7a45;
+
+}
+
+.back{
+
+display:block;
+text-align:center;
+margin-top:25px;
+text-decoration:none;
+color:#1d7a45;
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">
+
+<h1>🧪 Science Trivia</h1>
+
+<p>Test your science knowledge!</p>
+
+</div>
+
+
+<div class="quiz">
+
+
+<div class="question">
+
+<h3>1. Which organ is responsible for pumping blood?</h3>
+
+<label>
+<input type="radio" name="q1" value="0">
+Lung
+</label>
+
+<label>
+<input type="radio" name="q1" value="1">
+Heart
+</label>
+
+<label>
+<input type="radio" name="q1" value="0">
+Brain
+</label>
+
+</div>
+
+
+<div class="question">
+
+<h3>2. What gas do humans need for respiration?</h3>
+
+<label>
+<input type="radio" name="q2" value="1">
+Oxygen
+</label>
+
+<label>
+<input type="radio" name="q2" value="0">
+Carbon dioxide
+</label>
+
+<label>
+<input type="radio" name="q2" value="0">
+Nitrogen
+</label>
+
+</div>
+
+
+<div class="question">
+
+<h3>3. What is the basic unit of life?</h3>
+
+<label>
+<input type="radio" name="q3" value="1">
+Cell
+</label>
+
+<label>
+<input type="radio" name="q3" value="0">
+Atom
+</label>
+
+<label>
+<input type="radio" name="q3" value="0">
+Tissue
+</label>
+
+</div>
+
+
+<div class="question">
+
+<h3>4. Which planet is known as the Red Planet?</h3>
+
+<label>
+<input type="radio" name="q4" value="1">
+Mars
+</label>
+
+<label>
+<input type="radio" name="q4" value="0">
+Earth
+</label>
+
+<label>
+<input type="radio" name="q4" value="0">
+Jupiter
+</label>
+
+</div>
+
+
+<div class="question">
+
+<h3>5. What force pulls objects towards Earth?</h3>
+
+<label>
+<input type="radio" name="q5" value="1">
+Gravity
+</label>
+
+<label>
+<input type="radio" name="q5" value="0">
+Friction
+</label>
+
+<label>
+<input type="radio" name="q5" value="0">
+Magnetism
+</label>
+
+</div>
+
+
+<button onclick="checkQuiz()">
+Submit Answer
+</button>
+
+
+<div class="result" id="result"></div>
+
+
+</div>
+
+
+<a href="new.html" class="back">
+⬅ Back Home
+</a>
+
+
+</div>
+
+
+<script>
+
+function checkQuiz(){
+
+let score=0;
+
+let answers=document.querySelectorAll("input:checked");
+
+
+answers.forEach(function(answer){
+
+score+=Number(answer.value);
+
+});
+
+
+document.getElementById("result").innerHTML=
+"Your Score: "+score+"/5 🎉";
+
+
+}
+
+</script>
+
+
+</body>
+</html>
